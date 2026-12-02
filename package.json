@@ -24,7 +24,7 @@
 	},
 	"devDependencies": {
 		"@playwright/test": "^1.65.1",
-		"@vitest/coverage-v8": "^5.1.0",
+		"@vitest/coverage-v8": "^5.1.1",
 		"@wordpress/a11y": "^5.1.0",
 		"@wordpress/api-fetch": "^8.1.0",
 		"@wordpress/data": "^11.1.0",
